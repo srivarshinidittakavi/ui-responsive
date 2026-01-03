@@ -4,7 +4,7 @@ import { Button } from "./ui/button";
 
 import img1 from "../assets/image.png";
 import img2 from "../assets/coffee.jpg";
-import img3 from "../assets/image.png";
+import img3 from "../assets/react.svg";
 
 const images = [img1, img2, img3];
 
